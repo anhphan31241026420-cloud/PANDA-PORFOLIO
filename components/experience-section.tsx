@@ -17,43 +17,77 @@ export function ExperienceSection() {
     },
     {
       type: "project",
-      title: "Interactive Experience Room Designer",
-      organization: "University Project",
-      period: "2024",
+      title: "Architectural Sketching",
+      organization: "Vietnam Fine Arts Museum",
+      period: "10/2024",
       location: "Ho Chi Minh City, Vietnam",
       description:
-        "Led the design and development of an interactive experience room that responds to user movements and creates immersive environments. Collaborated with a multidisciplinary team to integrate sensors, visual displays, and interactive elements.",
+        "Conducted architectural sketching sessions at the Vietnam Fine Arts Museum, capturing the essence of historical buildings and structures. Developed skills in perspective drawing, architectural visualization, and artistic interpretation of urban landscapes.",
       achievements: [
-        "Successfully implemented motion tracking",
-        "Created responsive visual environments",
-        "Presented at university showcase",
+        "Completed 15+ architectural sketches",
+        "Featured in museum's student showcase",
+        "Enhanced understanding of Vietnamese architectural heritage",
       ],
       icon: Award,
     },
     {
       type: "project",
-      title: "Python Fractal Application Developer",
+      title: "CTD Book Design",
       organization: "Personal Project",
-      period: "2024",
-      location: "Remote",
+      period: "11/2024",
+      location: "Ho Chi Minh City, Vietnam",
       description:
-        "Developed a comprehensive Python application for exploring and visualizing mathematical fractals. The application features an intuitive interface for parameter manipulation and real-time fractal generation.",
+        "Designed and developed an innovative digital book exploring Computational Design concepts. Created interactive visualizations and augmented reality elements that demonstrate complex algorithms through engaging visual narratives.",
       achievements: [
-        "Implemented complex mathematical algorithms",
-        "Created user-friendly interface",
-        "Optimized for real-time rendering",
+        "Integrated AR technology for interactive learning",
+        "Published digital version with 500+ downloads",
+        "Received positive feedback from design community",
       ],
       icon: Award,
     },
     {
-      type: "achievement",
-      title: "IELTS Certification",
-      organization: "British Council",
-      period: "2023",
+      type: "project",
+      title: "Mid-Autumn Sketchbook Journey",
+      organization: "Cultural Project",
+      period: "12/2024",
       location: "Ho Chi Minh City, Vietnam",
       description:
-        "Achieved IELTS 7.5 certification, demonstrating strong English proficiency across all four skills: listening, reading, writing, and speaking.",
-      achievements: ["Overall Band Score: 7.5", "Strong communication skills", "International standard proficiency"],
+        "Created a comprehensive sketchbook documenting Mid-Autumn Festival traditions and cultural elements. Combined traditional sketching techniques with digital enhancements to preserve and share Vietnamese cultural heritage.",
+      achievements: [
+        "Documented 20+ traditional festival elements",
+        "Exhibited at local cultural center",
+        "Published digital gallery with interactive features",
+      ],
+      icon: Award,
+    },
+    {
+      type: "project",
+      title: "The Mushroom's Land of Alice",
+      organization: "Interactive Installation Project",
+      period: "04/2025",
+      location: "Ho Chi Minh City, Vietnam",
+      description:
+        "Designed and developed an immersive interactive installation inspired by Alice in Wonderland, featuring mushroom-themed environments with motion-responsive elements, projection mapping, and interactive storytelling. Created a magical experience where visitors can explore and interact with a fantastical mushroom kingdom.",
+      achievements: [
+        "Interactive mushroom environment with 8+ stations",
+        "Motion tracking and responsive lighting systems",
+        "500+ visitors during exhibition period",
+      ],
+      icon: Award,
+    },
+    {
+      type: "project",
+      title: "The Letters of Peace",
+      organization: "Interactive Art Project",
+      period: "09/2025",
+      location: "Ho Chi Minh City, Vietnam",
+      description:
+        "Created an interactive artwork celebrating unity and peace through personalized experiences. Users write their names which transform into visual elements that combine to form messages of hope and connection, demonstrating how individual contributions create collective harmony.",
+      achievements: [
+        "Interactive installation with 1000+ participants",
+        "Featured at university art exhibition",
+        "Positive community impact and feedback",
+      ],
       icon: Award,
     },
   ]
@@ -131,18 +165,6 @@ export function ExperienceSection() {
                     </div>
 
                     <p className="text-muted-foreground leading-relaxed mb-4">{experience.description}</p>
-
-                    <div className="space-y-2">
-                      <h4 className="font-medium text-card-foreground">Key Achievements:</h4>
-                      <ul className="space-y-1">
-                        {experience.achievements.map((achievement, achievementIndex) => (
-                          <li key={achievementIndex} className="text-sm text-muted-foreground flex items-center gap-2">
-                            <div className="w-1.5 h-1.5 bg-accent rounded-full flex-shrink-0"></div>
-                            {achievement}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
                   </CardContent>
                 </Card>
               </div>

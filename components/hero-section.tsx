@@ -27,11 +27,13 @@ export function HeroSection() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold mb-6 text-balance artistic-text-gradient">
-          Bridging Art & Technology
+          Welcome to my Portfolio
         </h1>
-        <p className="text-xl md:text-2xl mb-8 text-muted-foreground text-pretty max-w-3xl mx-auto leading-relaxed">
-          I'm <span className="font-semibold text-primary">Phan Quỳnh Anh</span>, an ArtTech student passionate about
-          creating immersive experiences that blend creativity with cutting-edge technology.
+        <p className="text-xl md:text-2xl mb-8 text-muted-foreground text-pretty max-w-3xl mx-auto leading-relaxed text-center">
+          As an ArtTech student, I explore the space<br />
+          where technology can meet creativity. I'm <span className="font-semibold artistic-text-gradient">Quynh Anh</span>, and<br />
+          I want to build immersive worlds that invite interaction and<br />
+          emotion which truly connect people.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
           <Button size="lg" className="font-semibold bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg">

@@ -6,34 +6,34 @@ import { ExternalLink, Github } from "lucide-react"
 export function PortfolioSection() {
   const projects = [
     {
-      title: "Interactive Experience Room",
+      title: "The Letters of Peace",
       description:
-        "Designed and developed an immersive interactive space that responds to user movements and gestures, creating a dynamic environment for artistic expression.",
+        "\"The Letter of Peace\" carries the message that every name holds its own light, like stars shining in the night sky. When these lights come together, they form the wings of a dove, lifting our hopes for peace and creating the words 'The letters of peace'. The project reminds us that peace does not begin with grand gestures, but with the simple faith and hope within each of us, ultimately forming 'We are one'.",
       image: "/placeholder-ipuad.png",
-      tags: ["Interactive Design", "Sensors", "Digital Art", "User Experience"],
+      tags: ["Interactive Design", "Peace", "Digital Art", "User Experience"],
       featured: true,
     },
     {
       title: "Mathematical Fractal Explorer",
       description:
-        "Built a Python application that generates and visualizes complex mathematical fractals, allowing users to explore the beauty of mathematical patterns.",
+        "Developed a Python-based application that generates and visualizes complex mathematical fractals, including Mandelbrot and Julia sets. Features interactive interface for zooming, parameter adjustment, and real-time rendering. Combines advanced mathematics with efficient programming to showcase the intersection of math, code, and art.",
       image: "/placeholder-9ieoc.png",
       tags: ["Python", "Mathematics", "Visualization", "Algorithm"],
       featured: true,
     },
     {
-      title: "Tech-Art Exhibition Participation",
+      title: "Mushroom's Land of Alice",
       description:
-        "Participated in prominent tech-art events and exhibitions, showcasing innovative projects that bridge the gap between technology and artistic expression.",
-      image: "/placeholder-lvbo9.png",
+        "Designed an immersive interactive mushroom room inspired by Alice's Wonderland, where visitors feel transported into a magical dream world. Integrated cutting-edge technologies including motion sensors, projection mapping, and interactive lighting systems to create responsive environments that react to user movements and gestures. Features include size-changing optical illusions, talking flora interfaces, and adaptive soundscapes that evolve based on visitor interactions, showcasing innovative tech-art integration.",
+      image: "/Screenshot 2025-09-27 232542.png",
       tags: ["Exhibition", "Digital Art", "Technology", "Innovation"],
       featured: false,
     },
     {
-      title: "User Interface Design Portfolio",
+      title: "CTD BOOK",
       description:
-        "Collection of UI/UX designs for various digital platforms, focusing on user-centered design principles and aesthetic appeal.",
-      image: "/placeholder-fue69.png",
+        "Designed an innovative digital book showcasing CTD (Computational Design) concepts through immersive holographic aesthetics. Features iridescent color schemes, interactive 3D elements, and augmented reality integration that brings mathematical formulas to life. The book explores the intersection of art, technology, and mathematics, presenting complex algorithms as visual poetry through spectrum-shifting gradients and morphing geometric patterns.",
+      image: "/Screenshot 2025-01-03 220706.png",
       tags: ["UI/UX", "Design Systems", "Prototyping", "User Research"],
       featured: false,
     },
@@ -61,14 +61,17 @@ export function PortfolioSection() {
                   className="group hover:shadow-xl transition-all duration-300 border-accent/20 overflow-hidden"
                 >
                   <div className="aspect-video overflow-hidden">
-                    <img
-                      src={project.image || "/placeholder.svg"}
-                      alt={project.title}
+                    <video
+                      src={project.title === "The Letters of Peace" ? "/THIÊN THẦN.mp4" : "/Untitled design.mp4"}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      controls
+                      autoPlay
+                      muted
+                      loop
                     />
                   </div>
                   <CardHeader>
-                    <CardTitle className="text-card-foreground group-hover:text-primary transition-colors">
+                    <CardTitle className="font-semibold text-card-foreground group-hover:text-primary transition-colors">
                       {project.title}
                     </CardTitle>
                   </CardHeader>
@@ -122,6 +125,15 @@ export function PortfolioSection() {
                             {tag}
                           </Badge>
                         ))}
+                      </div>
+                      <div className="flex gap-2 pt-2">
+                        <Button size="sm" variant="outline" className="flex-1 bg-transparent">
+                          <ExternalLink className="mr-2 h-4 w-4" />
+                          View Project
+                        </Button>
+                        <Button size="sm" variant="ghost">
+                          <Github className="h-4 w-4" />
+                        </Button>
                       </div>
                     </div>
                   </div>

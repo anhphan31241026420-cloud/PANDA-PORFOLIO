@@ -10,7 +10,7 @@ export function Navigation() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ["hero", "about", "skills", "portfolio", "experience", "contact"]
+      const sections = ["hero", "about", "tools", "portfolio", "experience", "contact"]
       const scrollPosition = window.scrollY + 100
 
       for (const section of sections) {
@@ -40,7 +40,7 @@ export function Navigation() {
   const navItems = [
     { id: "hero", label: "Home" },
     { id: "about", label: "About" },
-    { id: "skills", label: "Skills" },
+    { id: "tools", label: "Tools" },
     { id: "portfolio", label: "Portfolio" },
     { id: "experience", label: "Experience" },
     { id: "contact", label: "Contact" },

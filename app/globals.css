@@ -1,8 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
-
 :root {
   /* Updated to artistic blue and pink blended color palette */
   --background: oklch(0.98 0.02 240); /* Very light blue */

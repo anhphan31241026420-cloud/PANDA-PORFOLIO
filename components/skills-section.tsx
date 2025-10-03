@@ -1,5 +1,4 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Progress } from "@/components/ui/progress"
 import { Code, Palette, Users, Lightbulb } from "lucide-react"
 
 export function SkillsSection() {
@@ -8,40 +7,40 @@ export function SkillsSection() {
       title: "Technical Skills",
       icon: Code,
       skills: [
-        { name: "Python Development", level: 85 },
-        { name: "Computer Graphics", level: 80 },
-        { name: "Interactive Design", level: 90 },
-        { name: "Web Technologies", level: 75 },
+        "Python Development",
+        "Computer Graphics",
+        "Interactive Design",
+        "Web Technologies",
       ],
     },
     {
       title: "Creative Skills",
       icon: Palette,
       skills: [
-        { name: "Digital Art", level: 90 },
-        { name: "UI/UX Design", level: 85 },
-        { name: "Visual Design", level: 88 },
-        { name: "Drawing & Illustration", level: 82 },
+        "Digital Art",
+        "UI/UX Design",
+        "Visual Design",
+        "Drawing & Illustration",
       ],
     },
     {
       title: "Soft Skills",
       icon: Users,
       skills: [
-        { name: "Communication", level: 92 },
-        { name: "Teamwork", level: 90 },
-        { name: "Time Management", level: 88 },
-        { name: "Problem Solving", level: 85 },
+        "Communication",
+        "Teamwork",
+        "Time Management",
+        "Problem Solving",
       ],
     },
     {
       title: "Experience Design",
       icon: Lightbulb,
       skills: [
-        { name: "User Research", level: 80 },
-        { name: "Experience Strategy", level: 78 },
-        { name: "Immersive Environments", level: 85 },
-        { name: "Interactive Installations", level: 82 },
+        "User Research",
+        "Experience Strategy",
+        "Immersive Environments",
+        "Interactive Installations",
       ],
     },
   ]
@@ -70,12 +69,9 @@ export function SkillsSection() {
               </CardHeader>
               <CardContent className="space-y-4">
                 {category.skills.map((skill, skillIndex) => (
-                  <div key={skillIndex} className="space-y-2">
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-card-foreground">{skill.name}</span>
-                      <span className="text-sm text-muted-foreground">{skill.level}%</span>
-                    </div>
-                    <Progress value={skill.level} className="h-2" />
+                  <div key={skillIndex} className="flex items-center gap-3">
+                    <div className="w-2 h-2 bg-accent rounded-full flex-shrink-0"></div>
+                    <span className="text-sm font-medium text-card-foreground">{skill}</span>
                   </div>
                 ))}
               </CardContent>
